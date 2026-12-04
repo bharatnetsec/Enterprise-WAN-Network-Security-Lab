@@ -1,0 +1,8 @@
+# /etc/systemd/network/20-eth0.network on the Wazuh VM (systemd-networkd).
+# Fixed address below the VMware Host-only DHCP range (which starts around .128).
+# No gateway or DNS: the Host-only network is isolated and the VM only talks to its own subnet.
+[Match]
+Type=ether
+
+[Network]
+Address=192.168.74.10/24

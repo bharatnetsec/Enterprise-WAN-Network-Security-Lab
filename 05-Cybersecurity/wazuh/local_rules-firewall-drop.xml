@@ -1,0 +1,11 @@
+<!-- Appended to /var/ossec/etc/rules/local_rules.xml on the Wazuh VM.
+     Raises a level-7 alert for every line forwarded by FW-HQ that contains the tag FW-DROP.
+     The tag must be in the message body, not the program name: a program name of "kernel"
+     is claimed by Wazuh's built-in rule 4100 (level 0) and never reaches this rule. -->
+<group name="local,firewall,">
+  <rule id="100100" level="7">
+    <match>FW-DROP</match>
+    <description>FW-HQ firewall dropped a packet</description>
+    <group>firewall,dropped,</group>
+  </rule>
+</group>

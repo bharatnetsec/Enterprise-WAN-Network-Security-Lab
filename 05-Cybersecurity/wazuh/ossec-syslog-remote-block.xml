@@ -1,0 +1,10 @@
+<!-- Inserted into /var/ossec/etc/ossec.conf on the Wazuh VM, directly after the existing
+     agent <remote> block (secure, port 1514). Accepts syslog over UDP 514 from FW-HQ's
+     management address only, and listens only on the Wazuh VM's own management address. -->
+<remote>
+  <connection>syslog</connection>
+  <port>514</port>
+  <protocol>udp</protocol>
+  <allowed-ips>192.168.74.20</allowed-ips>
+  <local_ip>192.168.74.10</local_ip>
+</remote>
