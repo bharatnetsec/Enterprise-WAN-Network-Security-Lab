@@ -49,4 +49,4 @@ An enterprise network built three ways: a Cisco Packet Tracer design, a GNS3 + F
 
 ## Troubleshooting
 
-`07-Documentation/Troubleshooting-Log.md` and `07-Documentation/SIEM-Troubleshooting-Log.md`.
+[Troubleshooting Log](07-Documentation/Troubleshooting-Log.md) (Packet Tracer and GNS3) and [SIEM Troubleshooting Log](07-Documentation/SIEM-Troubleshooting-Log.md).
