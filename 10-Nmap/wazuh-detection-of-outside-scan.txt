@@ -1,0 +1,27 @@
+Wazuh alerts raised by the outside Nmap scan, 2026-12-06
+Scan: nmap -p 22,53,80,443,3389,8080 198.51.100.3 (run on OUTSIDE-SCANNER, 203.0.113.20)
+Wazuh VM: manager active, rule 100100 count in today's alerts.log before the scan: 0
+
+Count of rule 100100 alerts after the scan:
+$ sudo grep -c "Rule: 10010[0] (level 7)" /var/ossec/logs/alerts/alerts.log
+13
+
+Dropped packets recorded in the alerts (times inside each line are UTC):
+$ sudo grep -o "FW-DRO[P]: .*" /var/ossec/logs/alerts/alerts.log | cut -c10-
+15:40:07.923615 IP 203.0.113.20 > 172.16.10.10: ICMP echo request, id 14460, seq 0, length 8
+15:40:07.923799 IP 203.0.113.20.50707 > 172.16.10.10.443: tcp 0
+15:40:07.923829 IP 203.0.113.20 > 172.16.10.10: ICMP time stamp query id 878 seq 0, length 20
+15:40:07.923833 IP 203.0.113.20.50963 > 172.16.10.10.53: tcp 0
+15:40:07.923840 IP 203.0.113.20.50963 > 172.16.10.10.3389: tcp 0
+15:40:07.923843 IP 203.0.113.20.50963 > 172.16.10.10.443: tcp 0
+15:40:07.923845 IP 203.0.113.20.50963 > 172.16.10.10.22: tcp 0
+15:40:07.923847 IP 203.0.113.20.50963 > 172.16.10.10.8080: tcp 0
+15:40:09.009962 IP 203.0.113.20.50965 > 172.16.10.10.8080: tcp 0
+15:40:09.009998 IP 203.0.113.20.50965 > 172.16.10.10.22: tcp 0
+15:40:09.010001 IP 203.0.113.20.50965 > 172.16.10.10.443: tcp 0
+15:40:09.010004 IP 203.0.113.20.50965 > 172.16.10.10.3389: tcp 0
+15:40:09.010006 IP 203.0.113.20.50965 > 172.16.10.10.53: tcp 0
+
+Note: an earlier count with the plain pattern 'Rule: 100100' returned 15. Two of those lines
+came from Wazuh's own sudo alert quoting that grep command, so the bracketed pattern above
+(which cannot match its own command text) was used for the real count.

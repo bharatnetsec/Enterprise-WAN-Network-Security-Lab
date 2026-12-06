@@ -1,0 +1,17 @@
+Run on OUTSIDE-SCANNER (203.0.113.20), 2026-12-06
+Command: nmap -p 22,53,80,443,3389,8080 198.51.100.3
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-06 15:08 +0000
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Nmap scan report for 198.51.100.3
+Host is up (0.00059s latency).
+
+PORT     STATE    SERVICE
+22/tcp   filtered ssh
+53/tcp   filtered domain
+80/tcp   open     http
+443/tcp  filtered https
+3389/tcp filtered ms-wbt-server
+8080/tcp filtered http-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 1.25 seconds

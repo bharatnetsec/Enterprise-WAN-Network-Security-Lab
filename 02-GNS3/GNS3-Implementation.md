@@ -16,6 +16,8 @@ GNS3 2.2.61, GNS3 VM 0.21.0 in VMware Workstation, 4 GB RAM, KVM unavailable (Do
 | HQ-PC1, BR1-PC1 | AlpineNet | Clients |
 | HQ-SRV, HQ-MGMT | VPCS | Placeholders |
 | HQ-SW1 | Built-in Ethernet switch | VLAN access ports |
+| Switch1, Switch2 | Built-in Ethernet switch | Added for the Nmap scanners (see below) |
+| OUTSIDE-SCANNER, INSIDE-SCANNER | AlpineNmap | Nmap scanner nodes (added later) |
 
 FW-HQ also has eth3 on the management network (192.168.74.20/24) for sending logs to Wazuh. See `../05-Cybersecurity/SIEM-Design.md`.
 
@@ -48,6 +50,8 @@ Screenshot: `05-switch-vlan-ports`. HQ-SW1 ports: 1 = VLAN 10; 2, 3 = VLAN 20; 4
 | BR1-PC1 | 10.20.10.10/24 | 10.20.10.1 |
 | DMZ-SRV1 | 172.16.10.10/24 | 172.16.10.1 |
 | ISP-TEST-SRV | 203.0.113.10/24 | 203.0.113.1 |
+| OUTSIDE-SCANNER | 203.0.113.20/24 | 203.0.113.1 |
+| INSIDE-SCANNER | 192.168.1.50/24 | 192.168.1.1 |
 
 Routers: HQ-R1 eth0 10.255.2.1/30 (to BR1-R1), eth1-3 10.10.10/20/30.1/24 (OSPF passive), eth4 192.168.1.2/24, default via 192.168.1.1, router-id 1.1.1.1, `default-information originate`. BR1-R1 eth0 10.255.2.2/30, eth1 10.20.10.1/24, router-id 2.2.2.2. ISP-R1 eth0 198.51.100.2/29, eth1 203.0.113.1/24, no 10.x routes. Screenshots: `06-routers-ospf-1`, `-2`.
 
@@ -82,6 +86,19 @@ Routers: save with `write memory` (stored in `/etc/frr`). Firewall and servers: 
 | ISP-TEST-SRV to 10.10.10.10 with temporary route on ISP-R1 | 100% loss | `12-outside-route-test-1`, `-2` |
 | DMZ-SRV1 to inside, to ISP-TEST-SRV | Blocked | `13-dmz-blocked` |
 | After restart | Services recover with scripts | `14-restart*`, `15-persistence*` |
+
+## Nmap scanners (added later)
+
+Two scanner nodes were added for the Nmap project (`../10-Nmap/Nmap-Port-Scanning.md`). The template `AlpineNmap` uses the image `lab/alpine-nmap`, built in the GNS3 VM from `lab/alpine-net` plus Nmap (1 adapter, start command `/bin/sh`, persistent `/root`). Each scanner sets its address with `sh /root/scanner.sh`.
+
+Each switch was placed on an existing cable, so no other link or address changed:
+
+| Switch | Connects | Replaced the cable |
+|---|---|---|
+| Switch1 | ISP-R1 eth1, ISP-TEST-SRV eth0, OUTSIDE-SCANNER eth0 | ISP-R1 eth1 to ISP-TEST-SRV eth0 |
+| Switch2 | FW-HQ eth0, HQ-R1 eth4, INSIDE-SCANNER eth0 | FW-HQ eth0 to HQ-R1 eth4 |
+
+The saved project `enterprise-wan-mini.gns3` in this folder includes these four nodes.
 
 ## Differences from Packet Tracer
 

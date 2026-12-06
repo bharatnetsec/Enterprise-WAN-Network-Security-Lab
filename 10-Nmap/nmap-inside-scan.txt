@@ -1,0 +1,17 @@
+Run on INSIDE-SCANNER (192.168.1.50), 2026-12-06
+Command: nmap -p 22,53,80,443,3389,8080 172.16.10.10
+
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-06 15:23 +0000
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Nmap scan report for 172.16.10.10
+Host is up (0.00043s latency).
+
+PORT     STATE  SERVICE
+22/tcp   closed ssh
+53/tcp   closed domain
+80/tcp   open   http
+443/tcp  closed https
+3389/tcp closed ms-wbt-server
+8080/tcp closed http-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 0.04 seconds

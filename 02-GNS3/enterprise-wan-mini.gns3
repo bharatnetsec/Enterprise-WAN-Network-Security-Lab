@@ -69,8 +69,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth1",
-                            "x": 28,
-                            "y": 61
+                            "x": 12,
+                            "y": 47
                         },
                         "node_id": "f4f51cff-d46b-48c2-86eb-bed49f8710dd",
                         "port_number": 0
@@ -105,8 +105,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth2",
-                            "x": 33,
-                            "y": 62
+                            "x": -6,
+                            "y": 46
                         },
                         "node_id": "f4f51cff-d46b-48c2-86eb-bed49f8710dd",
                         "port_number": 0
@@ -177,8 +177,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth3",
-                            "x": 23,
-                            "y": 61
+                            "x": -43,
+                            "y": 18
                         },
                         "node_id": "f4f51cff-d46b-48c2-86eb-bed49f8710dd",
                         "port_number": 0
@@ -230,42 +230,6 @@
                         },
                         "node_id": "fb62c99f-f176-43d0-967f-d30e4072dbfa",
                         "port_number": 5
-                    }
-                ],
-                "suspend": false
-            },
-            {
-                "filters": {},
-                "link_id": "c85f739a-879c-4f2b-b6e3-a69d5391f751",
-                "link_style": {
-                    "color": "#000000",
-                    "type": 1,
-                    "width": 2
-                },
-                "nodes": [
-                    {
-                        "adapter_number": 0,
-                        "label": {
-                            "rotation": 0,
-                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
-                            "text": "eth0",
-                            "x": -4,
-                            "y": -3
-                        },
-                        "node_id": "4910fc71-2de8-45a5-809c-fb077490221c",
-                        "port_number": 0
-                    },
-                    {
-                        "adapter_number": 1,
-                        "label": {
-                            "rotation": 0,
-                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
-                            "text": "eth1",
-                            "x": 62,
-                            "y": 48
-                        },
-                        "node_id": "d307df65-c206-4ae1-a004-f97e47643660",
-                        "port_number": 0
                     }
                 ],
                 "suspend": false
@@ -344,42 +308,6 @@
             },
             {
                 "filters": {},
-                "link_id": "8d84da36-602d-4f95-9e54-1c29e23184f7",
-                "link_style": {
-                    "color": "#000000",
-                    "type": 1,
-                    "width": 2
-                },
-                "nodes": [
-                    {
-                        "adapter_number": 0,
-                        "label": {
-                            "rotation": 0,
-                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
-                            "text": "eth0",
-                            "x": 23,
-                            "y": 68
-                        },
-                        "node_id": "c212667d-f9da-4159-a185-3ec27bc71c15",
-                        "port_number": 0
-                    },
-                    {
-                        "adapter_number": 4,
-                        "label": {
-                            "rotation": 0,
-                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
-                            "text": "eth4",
-                            "x": 41,
-                            "y": -17
-                        },
-                        "node_id": "f4f51cff-d46b-48c2-86eb-bed49f8710dd",
-                        "port_number": 0
-                    }
-                ],
-                "suspend": false
-            },
-            {
-                "filters": {},
                 "link_id": "dae342c3-264a-4eeb-8e35-f81e04d6048a",
                 "link_style": {
                     "color": "#000000",
@@ -393,8 +321,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth1",
-                            "x": 34,
-                            "y": -10
+                            "x": 60,
+                            "y": -26
                         },
                         "node_id": "c212667d-f9da-4159-a185-3ec27bc71c15",
                         "port_number": 0
@@ -429,8 +357,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth2",
-                            "x": -6,
-                            "y": 38
+                            "x": -39,
+                            "y": 43
                         },
                         "node_id": "c212667d-f9da-4159-a185-3ec27bc71c15",
                         "port_number": 0
@@ -465,8 +393,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth3",
-                            "x": 71,
-                            "y": 36
+                            "x": 77,
+                            "y": 46
                         },
                         "node_id": "c212667d-f9da-4159-a185-3ec27bc71c15",
                         "port_number": 0
@@ -481,6 +409,210 @@
                             "y": 20
                         },
                         "node_id": "df170136-75e6-4016-9674-c95f67ae7dc9",
+                        "port_number": 2
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "30285949-9a66-4a3d-8827-481b347c27e3",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": 71,
+                            "y": 31
+                        },
+                        "node_id": "d307df65-c206-4ae1-a004-f97e47643660",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -3,
+                            "y": 6
+                        },
+                        "node_id": "9bb64aa2-d21b-4697-a389-813eb64feee1",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "8fc0218b-8ef6-4358-b5c5-1274a154e862",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": -7,
+                            "y": 23
+                        },
+                        "node_id": "4910fc71-2de8-45a5-809c-fb077490221c",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 75,
+                            "y": 22
+                        },
+                        "node_id": "9bb64aa2-d21b-4697-a389-813eb64feee1",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "63465815-e2f1-4dd1-bde2-75a93e59997c",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": -7,
+                            "y": 28
+                        },
+                        "node_id": "79ce324d-47e6-4505-b28f-e8006a61ea03",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e2",
+                            "x": 75,
+                            "y": 16
+                        },
+                        "node_id": "9bb64aa2-d21b-4697-a389-813eb64feee1",
+                        "port_number": 2
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "4e173e8d-0a51-4092-969b-d2aba0e89979",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "c212667d-f9da-4159-a185-3ec27bc71c15",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "a84f22d0-d330-4607-ade0-38e91f0584c5",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "bfdd9f09-196a-48a5-bdb0-f0890c74798b",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 4,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "4/0"
+                        },
+                        "node_id": "f4f51cff-d46b-48c2-86eb-bed49f8710dd",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/1"
+                        },
+                        "node_id": "a84f22d0-d330-4607-ade0-38e91f0584c5",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "f2281e42-b8e4-4393-9831-f29253176f9c",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 72,
+                            "y": 0
+                        },
+                        "node_id": "e178371a-7717-4f26-afe1-4d2be61054e8",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e2",
+                            "x": 3,
+                            "y": 39
+                        },
+                        "node_id": "a84f22d0-d330-4607-ade0-38e91f0584c5",
                         "port_number": 2
                     }
                 ],
@@ -515,7 +647,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "50ac246daedb7b91593847b3a3ca1ca694f11e802e34badf41e09c3e80b47ec0",
+                    "container_id": "ef489d794416a1b4a61cb6411ca33778ddc3fe2d86b91f4a07df77df3ba52e6a",
                     "environment": "FRR_PROFILE=full,\nTERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -529,8 +661,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "d2b38150-4c14-41fe-9cc9-970299282e90",
                 "width": 66,
-                "x": -625,
-                "y": -236,
+                "x": -553,
+                "y": -210,
                 "z": 1
             },
             {
@@ -560,7 +692,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "5b16e482094dbed60dca6ed43f8bb9b7ac1f406b7287fb42a7b76f261415b9cd",
+                    "container_id": "b4a5ab9b1baf37abe62296853f0e05a287a181f088750e44529cb2743977f3ba",
                     "environment": "FRR_PROFILE=full,\nTERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -574,8 +706,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "d2b38150-4c14-41fe-9cc9-970299282e90",
                 "width": 66,
-                "x": -323,
-                "y": -165,
+                "x": -358,
+                "y": -133,
                 "z": 1
             },
             {
@@ -660,8 +792,8 @@
                 "symbol": ":/symbols/ethernet_switch.svg",
                 "template_id": "1966b864-93e7-32d5-965f-001384eec461",
                 "width": 72,
-                "x": -643,
-                "y": -85,
+                "x": -773,
+                "y": -47,
                 "z": 1
             },
             {
@@ -689,8 +821,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -555,
-                "y": 80,
+                "x": -630,
+                "y": 177,
                 "z": 1
             },
             {
@@ -718,8 +850,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -471,
-                "y": 12,
+                "x": -514,
+                "y": 83,
                 "z": 1
             },
             {
@@ -749,7 +881,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "aa9f316560ef46151924a8fcdb182d12bc3351d952bed5fb7dd93a57d8319103",
+                    "container_id": "562ccf73d90121b21a1e4ff463f43c02fd5fc3b890ae3ac3f50efca83a24b798",
                     "environment": "\nTERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -794,7 +926,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "2e648f2e35d0f0c4852c896440e690b8944ba4b589c53de529b63e1fe9574159",
+                    "container_id": "255c1f00adc9c690cd6de45e60cabcd628342732557949d3cbec1c7cdb3513cb",
                     "environment": "FRR_PROFILE=full,\nTERM=xterm",
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -837,7 +969,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "0aba0d507645340db3a5734d1edcc7846d8bd167fadefafea4888d398db13415",
+                    "container_id": "34697d3853b3eefddab29672055b4b052387b3bb5fbc8ebda85f382ab13f4649",
                     "environment": "TERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -883,7 +1015,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "09c36c555cf97bc00133664a1bb4274f2795d639d3d389935840a17a9ff41af6",
+                    "container_id": "4a05448cff75661fb7bb660f423c22ed99aa8007d5cdb104a34145b6434040b4",
                     "environment": "TERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -898,8 +1030,8 @@
                 "symbol": ":/symbols/docker_guest.svg",
                 "template_id": "fdd7f083-77c7-4cfe-b793-6115743965ee",
                 "width": 65,
-                "x": -325,
-                "y": -539,
+                "x": -86,
+                "y": -431,
                 "z": 1
             },
             {
@@ -929,7 +1061,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "e7eb8c74472152ce11eaba9150f6743f2e5e66864d43450a656277a73212debc",
+                    "container_id": "1e89c54be90ff2bd00a7654f92006a4b4da7988c3900f406c8e4520b5261ac37",
                     "environment": "\nTERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -944,8 +1076,8 @@
                 "symbol": ":/symbols/docker_guest.svg",
                 "template_id": "dee02a94-e52f-44bb-ab93-f027f6976f8c",
                 "width": 65,
-                "x": -701,
-                "y": 45,
+                "x": -845,
+                "y": 118,
                 "z": 1
             },
             {
@@ -975,7 +1107,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "5557c33babe4f35b9c95829cdae14130e59c9d43fe11121ae25454be1b2d5b18",
+                    "container_id": "8bd9e6f1c40997470ceb91ea49bf64a68b3d53855b99b1047f4a105ab835c636",
                     "environment": "\nTERM=xterm",
                     "extra_hosts": "",
                     "extra_volumes": [
@@ -1079,11 +1211,261 @@
                 "x": -265,
                 "y": -335,
                 "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5022,
+                "console_auto_start": false,
+                "console_type": "none",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 32,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "Switch1",
+                    "x": 5,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "Switch1",
+                "node_id": "9bb64aa2-d21b-4697-a389-813eb64feee1",
+                "node_type": "ethernet_switch",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "name": "Ethernet0",
+                            "port_number": 0,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet1",
+                            "port_number": 1,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet2",
+                            "port_number": 2,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet3",
+                            "port_number": 3,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet4",
+                            "port_number": 4,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet5",
+                            "port_number": 5,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet6",
+                            "port_number": 6,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet7",
+                            "port_number": 7,
+                            "type": "access",
+                            "vlan": 1
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/ethernet_switch.svg",
+                "template_id": "1966b864-93e7-32d5-965f-001384eec461",
+                "width": 72,
+                "x": -385,
+                "y": -486,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5023,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "OUTSIDE-SCANNER",
+                    "x": -31,
+                    "y": -28
+                },
+                "locked": false,
+                "name": "OUTSIDE-SCANNER",
+                "node_id": "79ce324d-47e6-4505-b28f-e8006a61ea03",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5024,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "825a187274b4cf23ee1c3662641e2c74245be95dfe95bd4eaadf282d334b2eec",
+                    "environment": "TERM=xterm",
+                    "extra_hosts": null,
+                    "extra_volumes": [
+                        "/root"
+                    ],
+                    "image": "lab/alpine-nmap:latest",
+                    "mac_address": "02:42:ce:32:4d:00",
+                    "start_command": "/bin/sh",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "ffa94db9-1a3f-451e-b4bf-a939468452d9",
+                "width": 65,
+                "x": -181,
+                "y": -534,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5025,
+                "console_auto_start": false,
+                "console_type": "none",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 32,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "Switch2",
+                    "x": 5,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "Switch2",
+                "node_id": "a84f22d0-d330-4607-ade0-38e91f0584c5",
+                "node_type": "ethernet_switch",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "name": "Ethernet0",
+                            "port_number": 0,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet1",
+                            "port_number": 1,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet2",
+                            "port_number": 2,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet3",
+                            "port_number": 3,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet4",
+                            "port_number": 4,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet5",
+                            "port_number": 5,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet6",
+                            "port_number": 6,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet7",
+                            "port_number": 7,
+                            "type": "access",
+                            "vlan": 1
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/ethernet_switch.svg",
+                "template_id": "1966b864-93e7-32d5-965f-001384eec461",
+                "width": 72,
+                "x": -607,
+                "y": -280,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5026,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "INSIDE-SCANNER",
+                    "x": -30,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "INSIDE-SCANNER",
+                "node_id": "e178371a-7717-4f26-afe1-4d2be61054e8",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5027,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "146f84903e085ae380eec3dc0120c6b09ebc8799050e5ef29df4015898a07779",
+                    "environment": "TERM=xterm",
+                    "extra_hosts": null,
+                    "extra_volumes": [
+                        "/root"
+                    ],
+                    "image": "lab/alpine-nmap:latest",
+                    "mac_address": "02:42:78:37:1a:00",
+                    "start_command": "/bin/sh",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "ffa94db9-1a3f-451e-b4bf-a939468452d9",
+                "width": 65,
+                "x": -727,
+                "y": -202,
+                "z": 1
             }
         ]
     },
     "type": "topology",
     "variables": null,
     "version": "2.2.61",
-    "zoom": 46
+    "zoom": 50
 }
