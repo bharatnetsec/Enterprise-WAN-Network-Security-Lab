@@ -9,6 +9,7 @@ An enterprise network built three ways: a Cisco Packet Tracer design, a GNS3 + F
 | Packet Tracer (HQ, 2 branches, DMZ, ASA 5505) | `03-Packet-Tracer/` | Complete |
 | GNS3 + FRR + nftables firewall | `02-GNS3/` | Complete |
 | Wazuh SIEM (4.14.11) | `05-Cybersecurity/` | Complete, tested |
+| Wireshark captures of the GNS3 firewall | `09-Wireshark/` | Complete, tested |
 | Firewall config files | `04-Network-Security/fw-hq/` | Current versions |
 | Docs | `01-Architecture/`, `07-Documentation/` | |
 | Screenshots | `08-Screenshots/` (SIEM), plus per-part `Screenshots/` | |
@@ -40,6 +41,7 @@ An enterprise network built three ways: a Cisco Packet Tracer design, a GNS3 + F
 - Packet Tracer: routing, NAT, DMZ publishing and the blocked paths are tested (`03-Packet-Tracer/Packet-Tracer-Test-Report.md`).
 - GNS3: same policy reproduced with nftables (`02-GNS3/GNS3-Implementation.md`).
 - SIEM: dropped packets on FW-HQ arrive in Wazuh as custom rule 100100 (level 7). A DMZ test took alerts from 10 to 12, an outside probe from 12 to 14; the dashboard showed 14 (`05-Cybersecurity/SIEM-Design.md`).
+- Wireshark: captures on both sides of FW-HQ show an allowed web request translated by NAT, and a blocked port and ping that never reach the DMZ (`09-Wireshark/Wireshark-Traffic-Analysis.md`).
 
 ## Not tested / known limitations
 
